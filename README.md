@@ -1,5 +1,7 @@
 <div align="center">
 
+Hi
+
 # 🎂 Mekky's Cakes API
 
 **A production-grade, bilingual e-commerce REST API for a custom cake ordering platform**
